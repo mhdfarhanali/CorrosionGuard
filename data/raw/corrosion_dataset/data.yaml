@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['Metal']
+
+roboflow:
+  workspace: work-9raea
+  project: work-gv7fw
+  version: 6
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/work-9raea/work-gv7fw/dataset/6

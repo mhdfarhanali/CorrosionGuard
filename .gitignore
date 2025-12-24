@@ -1,0 +1,82 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+ENV/
+
+# Environment Variables / Secrets
+.env
+.env.*
+*.key
+*.pem
+*.token
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Optional: remove notebook outputs
+*.nbconvert.ipynb
+
+# Machine Learning / Deep Learning
+
+# Model weights
+*.h5
+*.pt
+*.pth
+*.onnx
+*.joblib
+*.pkl
+*.ckpt
+*.sav
+
+# Training artifacts
+logs/
+runs/
+checkpoints/
+wandb/
+
+# YOLO / Computer Vision
+datasets/
+yolo_dataset/
+yolov8_dataset/
+*.cache
+*.weights
+
+# YOLO training outputs
+runs/detect/
+runs/segment/
+runs/train/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Outputs & Predictions
+outputs/
+predictions/
+visualizations/
+results/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+*.out

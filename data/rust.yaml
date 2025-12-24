@@ -1,0 +1,6 @@
+names:
+  0: corrosion
+path: ../data/raw/corrosion_dataset
+test: test
+train: train
+val: valid
